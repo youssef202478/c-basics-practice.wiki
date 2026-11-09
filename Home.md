@@ -17,5 +17,11 @@ Welcome to the **c-basics-practice** repository. This project is dedicated to le
 To run any C file from this repository on your computer, follow these steps:
 
 1. **Clone the repository:**
+   ```bash
    git clone [https://github.com/youssef202478/c-basics-practice.git](https://github.com/youssef202478/c-basics-practice.git)
    cd c-basics-practice
+
+Compile and run a file:
+Bash
+gcc filename.c -o program
+./program
